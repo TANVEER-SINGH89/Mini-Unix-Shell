@@ -1,0 +1,28 @@
+# Mini Unix Shell
+
+A simple Unix-like shell implemented in C, capable of executing commands, handling I/O redirection, and maintaining command history. This project simulates a terminal environment and helps learn basic shell functionalities.
+
+---
+
+## Features
+
+- Execute standard shell commands (`ls`, `pwd`, `echo`, etc.)
+- **Pipelines**: Connect multiple commands using `|`
+- **Input/Output Redirection**: `<`, `>`, `>>`
+- **Command History**: Access previous commands using arrow keys
+- **Background Execution**: Run commands using `&`
+- **Custom `cd` command**
+- **Error handling** for invalid commands
+
+---
+
+## Requirements
+
+- GCC compiler
+- Linux environment (Ubuntu recommended)
+- `readline` library for input and history
+
+Install readline (Ubuntu):
+
+```bash
+sudo apt-get install libreadline-dev
