@@ -1,6 +1,11 @@
-# Mini Unix Shell
+# 🐚 Mini Unix Shell (C | Linux Systems Programming)
 
 ![Mini Unix Shell Logo](docs/screenshots/A_vector-style_digital_logo_for_a_"Mini_Unix_Shell.png)
+[![Language](https://img.shields.io/badge/Language-C-blue)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Unix-informational)](https://www.kernel.org/)
+[![Build](https://img.shields.io/badge/Build-GCC-success)](https://gcc.gnu.org/)
+[![License](https://img.shields.io/github/license/TANVEER-SINGH89/MINI-UNIX-SHELL)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/TANVEER-SINGH89/MINI-UNIX-SHELL?style=social)](https://github.com/TANVEER-SINGH89/MINI-UNIX-SHELL/stargazers)
 
 ## Overview
 **Mini Unix Shell** is a lightweight Unix-like command-line shell implemented in C. This project simulates core functionalities of a Unix shell while maintaining simplicity for educational purposes. The shell provides basic command execution along with advanced features like **command history, piping, and I/O redirection**.
